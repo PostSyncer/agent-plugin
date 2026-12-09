@@ -19,9 +19,12 @@ You need a PostSyncer account. The Free plan includes the MCP server: [sign up a
 ```bash
 hermes plugins install PostSyncer/agent-plugin --no-enable
 hermes plugins enable postsyncer
+hermes mcp login postsyncer
 ```
 
-The first time a PostSyncer tool runs, Hermes opens the PostSyncer sign-in page in your browser (OAuth 2.1 with PKCE and dynamic client registration, so no API key). Sign in and approve, then ask Hermes something like "List my PostSyncer workspaces".
+The last command opens the PostSyncer sign-in page in your browser. Sign in and click **Allow**. Hermes registers itself with PostSyncer and stores the token, so you never paste an API key (OAuth 2.1 with PKCE and dynamic client registration). It waits five minutes for you to finish; if the time runs out, run the command again.
+
+Then ask Hermes something like "List my PostSyncer workspaces". Hermes asks you to approve each PostSyncer tool call (once, for the session, or always). The skill is also there as the `/postsyncer:postsyncer` command.
 
 ### Kiro
 
