@@ -1,0 +1,46 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "postsyncer",
+  "version": "1.8.3",
+  "description": "Schedule, publish and analyze social media posts from your AI agent across 14 networks: X, Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads, Bluesky, Mastodon, Pinterest, Telegram, Google Business Profile, Slack and Discord. Write in your brand voice, manage media, campaigns, labels, comments, Google reviews, webhooks, analytics, workspaces and your team through the PostSyncer MCP server.",
+  "author": {
+    "name": "PostSyncer",
+    "email": "support@postsyncer.com",
+    "url": "https://postsyncer.com"
+  },
+  "homepage": "https://postsyncer.com/mcp-social-media",
+  "repository": "https://github.com/PostSyncer/agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "postsyncer",
+    "social media",
+    "social-media",
+    "schedule post",
+    "scheduling",
+    "content calendar",
+    "analytics",
+    "instagram",
+    "tiktok",
+    "linkedin",
+    "youtube",
+    "x",
+    "twitter",
+    "facebook",
+    "threads",
+    "bluesky",
+    "mastodon",
+    "pinterest",
+    "telegram",
+    "google business profile",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "postsyncer": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
