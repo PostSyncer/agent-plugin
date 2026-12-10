@@ -28,7 +28,12 @@ Then ask Hermes something like "List my PostSyncer workspaces". Hermes asks you 
 
 ### Kiro
 
-Open **Powers**, choose **Add Custom Power**, then **Import power from GitHub**, and paste `https://github.com/PostSyncer/agent-plugin`. Kiro connects to the MCP server and asks you to sign in to PostSyncer the first time a tool runs. The power turns on when you talk about social media posts, scheduling or any of the networks above.
+1. Open a project folder in Kiro (the Powers list only shows up with a project open).
+2. Open the Kiro panel, go to **Powers** and click **Add Custom Power**.
+3. Choose **Import power from a repository URL**, paste `https://github.com/PostSyncer/agent-plugin` and press Enter.
+4. Under **MCP Servers**, the PostSyncer server now has an **Authenticate** button. Click it, sign in to PostSyncer in your browser and click **Allow**. The server gets a green check when it's connected.
+
+Then ask Kiro something like "List my PostSyncer workspaces". Kiro asks before it uses the power's tools (Allow, Deny or Always deny). The power turns on when you mention PostSyncer, social media posts, scheduling or any of the networks above.
 
 ### Other clients
 
